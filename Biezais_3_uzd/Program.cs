@@ -14,7 +14,7 @@ namespace HelloWorld
             double c = Math.Sqrt(a * a + b * b);
             double S = a * b / 2;
             double P = a + b + c;
-            Console.Write("Hipotenūa c =" + c);
+            Console.Write("Hipotenūa c =" + c); //pierakstu komentaru
             Console.Write("Laukums S =" + S);
             Console.Write("Laukums P =" + P);
         }
